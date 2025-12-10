@@ -1,0 +1,120 @@
+/* assets/css/estilos.css */
+
+/*
+Paleta de colores:
+Negro principal: #000000 (o un oscuro muy profundo como #121212)
+Amarillo acento: #FFD700 (Dorado)
+Texto: #FFFFFF o un gris claro #f8f9fa
+*/
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #121212; /* Un negro menos profundo que el #000 puro */
+    color: #f8f9fa;
+    overflow-x: hidden; /* Evita scroll horizontal por animaciones AOS */
+}
+
+/* Colores de acento */
+.text-warning {
+    color: #FFD700 !important;
+}
+
+.btn-warning {
+    background-color: #FFD700;
+    border-color: #FFD700;
+    color: #121212;
+    font-weight: 600;
+    padding: 0.75rem 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.btn-warning:hover {
+    background-color: #e6c200;
+    border-color: #e6c200;
+    color: #000;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(255, 215, 0, 0.2);
+}
+
+.btn-outline-warning {
+    border-color: #FFD700;
+    color: #FFD700;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-warning:hover {
+    background-color: #FFD700;
+    color: #121212;
+}
+
+/* Títulos */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    color: #FFD700; /* Títulos en amarillo */
+}
+
+/* Navbar */
+.navbar {
+    transition: background-color 0.4s ease, padding 0.4s ease;
+}
+
+.navbar-brand {
+    font-weight: 900;
+    font-size: 1.8rem;
+    color: #FFD700 !important;
+}
+
+.nav-link {
+    color: #ffffff !important;
+    font-weight: 500;
+    margin: 0 0.5rem;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: #FFD700 !important;
+}
+
+/* Navbar Scrolled (Efecto Sticky) */
+.navbar-scrolled {
+    background-color: #000000;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+}
+
+/* Secciones */
+section {
+    padding: 80px 0;
+}
+
+/* Tarjetas (Paquetes, Blog) */
+.card {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(255, 215, 0, 0.1);
+}
+
+/* Formularios */
+.form-control {
+    background-color: #222;
+    border: 1px solid #444;
+    color: #fff;
+}
+
+.form-control:focus {
+    background-color: #333;
+    border-color: #FFD700;
+    color: #fff;
+    box-shadow: 0 0 0 0.25rem rgba(255, 215, 0, 0.25);
+}
+
+.form-label {
+    color: #FFD700;
+    font-weight: 500;
+}

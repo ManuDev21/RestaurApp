@@ -1,0 +1,67 @@
+/* assets/css/admin.css */
+
+#adminWrapper {
+    min-height: 100vh;
+}
+
+#adminSidebar {
+    width: 280px;
+    min-height: 100vh;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+#adminSidebar .nav-link {
+    font-size: 1.1rem;
+    padding: 0.75rem 1rem;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#adminSidebar .nav-link:hover,
+#adminSidebar .nav-link.active { /* Asumimos que JS pondrá la clase 'active' */
+    background-color: #FFD700;
+    color: #000 !important;
+    border-radius: 5px;
+}
+
+#adminContent {
+    flex-grow: 1;
+    background-color: #1a1a1a;
+}
+
+/* Estilos para las tablas Bootstrap */
+.bootstrap-table .fixed-table-container {
+    border: 1px solid #333;
+}
+
+.bootstrap-table .table {
+    color: #f8f9fa;
+}
+
+.bootstrap-table .table thead th {
+    background-color: #222;
+    border-color: #444;
+    color: #FFD700;
+}
+
+.bootstrap-table .table-hover tbody tr:hover {
+    background-color: #2c2c2c;
+    color: #fff;
+}
+
+/* Responsivo para el sidebar */
+@media (max-width: 991.98px) {
+    #adminSidebar {
+        position: fixed;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        z-index: 1030; /* Encima del contenido */
+        width: 280px;
+        /* Estará colapsado por defecto por Bootstrap */
+    }
+    
+    /* Cuando se expande, necesita un fondo oscuro */
+    .collapse.show#adminSidebar {
+        box-shadow: 0 0 30px rgba(0,0,0,0.8);
+    }
+}
